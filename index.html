@@ -17,6 +17,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
 .tools{display:flex;justify-content:flex-end;gap:19px;font-size:11px}.tools button{border:0;background:none}
 .language-switcher{appearance:none;background:#fff;border:1px solid var(--line);padding:7px 8px;font-size:10px;font-weight:800;letter-spacing:.4px;color:var(--ink);cursor:pointer;border-radius:0}
 .language-switcher:focus{outline:2px solid #888;outline-offset:2px}
+.utility-right{display:flex;align-items:center;gap:10px}
 .mobile-menu{display:none}
 .hero{margin:18px 3.5% 0;position:relative;aspect-ratio:1200/425;min-height:0;overflow:hidden;background:#e7e7e7}
 .hero img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
@@ -62,19 +63,19 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
 .footer-bottom{border-top:1px solid #333;padding-top:18px;display:flex;justify-content:space-between;color:#888;font-size:9px}
 .cart{position:fixed;right:20px;bottom:20px;background:#111;color:white;padding:14px 18px;border:0;z-index:30;font-size:11px;box-shadow:0 4px 18px #0002}
 @media(max-width:800px){.menu{gap:12px;font-size:9px}.header{padding:0 3%;}.category-grid,.products{grid-template-columns:repeat(2,1fr)}.category{height:260px}.footer-top{grid-template-columns:1fr 1fr}.feature{grid-template-columns:1fr}.feature img{max-height:360px}.hero{height:auto;min-height:0;margin:10px 3% 0}.hero img{object-position:center}}
-@media(max-width:560px){.utility{padding:0 15px}.header{height:62px;grid-template-columns:40px 1fr 108px;padding:0 15px}.mobile-menu{display:block;border:0;background:none;font-size:20px}.menu{display:none;position:absolute;top:62px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.menu.open{display:flex}.logo{font-size:27px}.tools{gap:10px;font-size:10px}.tools .account{display:none}.language-switcher{padding:6px 5px}.hero{height:auto;min-height:0}.hero img{object-position:center}.section{padding:42px 15px 10px}.section h2{font-size:22px}.section-head p{display:none}.category-grid{gap:8px}.category{height:220px}.category span{left:9px;bottom:9px;padding:9px 10px;font-size:9px}.tabs{gap:15px;overflow:auto;white-space:nowrap}.products{gap:17px 9px}.product-image{height:250px}.product-info h3{font-size:12px}.price-row{font-size:10px}.price-row button{padding:8px}.feature{margin:42px 15px 10px}.feature-copy{padding:28px 22px}.info-strip{margin:38px 15px;grid-template-columns:1fr}.info{border-right:0;border-bottom:1px solid var(--line)}.footer{padding:38px 18px 20px}.footer-top{gap:25px 16px}.footer-logo{font-size:30px}.footer-bottom{gap:12px;flex-direction:column}.cart{right:12px;bottom:12px}}
+@media(max-width:560px){.utility{padding:0 15px}.header{height:62px;grid-template-columns:40px 1fr 100px;padding:0 15px}.mobile-menu{display:block;border:0;background:none;font-size:20px}.menu{display:none;position:absolute;top:62px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.menu.open{display:flex}.logo{font-size:27px}.tools{gap:6px;font-size:9px}.tools .account{display:none}.utility-right{gap:6px}.language-switcher{padding:5px 6px}.hero{height:auto;min-height:0}.hero img{object-position:center}.section{padding:42px 15px 10px}.section h2{font-size:22px}.section-head p{display:none}.category-grid{gap:8px}.category{height:220px}.category span{left:9px;bottom:9px;padding:9px 10px;font-size:9px}.tabs{gap:15px;overflow:auto;white-space:nowrap}.products{gap:17px 9px}.product-image{height:250px}.product-info h3{font-size:12px}.price-row{font-size:10px}.price-row button{padding:8px}.feature{margin:42px 15px 10px}.feature-copy{padding:28px 22px}.info-strip{margin:38px 15px;grid-template-columns:1fr}.info{border-right:0;border-bottom:1px solid var(--line)}.footer{padding:38px 18px 20px}.footer-top{gap:25px 16px}.footer-logo{font-size:30px}.footer-bottom{gap:12px;flex-direction:column}.cart{right:12px;bottom:12px}}
 </style>
 </head>
 <body>
 <div class="announcement" data-i18n="announcement">PENGIRIMAN GRATIS UNTUK PESANAN PILIHAN · TEMUKAN KOLEKSI TERBARU</div>
-<div class="utility"><span data-i18n="officialStore">Toko Resmi MANTEES</span><span>Indonesia / IDR Rp</span></div>
+<div class="utility"><span data-i18n="officialStore">Toko Resmi MANTEES</span><div class="utility-right"><span>Indonesia / IDR Rp</span><select class="language-switcher" id="languageSwitcher" aria-label="Pilih bahasa / Select language"><option value="id">ID</option><option value="en">EN</option></select></div></div>
 <header class="header">
   <button class="mobile-menu" onclick="document.querySelector('.menu').classList.toggle('open')" aria-label="Open menu">☰</button>
   <nav class="menu">
     <a href="#koleksi" data-i18n="shopAll">Semua Produk</a><a href="#football" data-i18n="football">Sepak Bola</a><a href="#basketball" data-i18n="basketball">Basket</a><a href="#women" data-i18n="women">Wanita</a><a href="#teamwear" data-i18n="teamwear">Seragam Tim</a>
   </nav>
   <a class="logo" href="#">MANTEES<span>®</span></a>
-  <div class="tools"><select class="language-switcher" id="languageSwitcher" aria-label="Pilih bahasa"><option value="id">ID</option><option value="en">EN</option></select><a class="account" href="#about" data-i18n="account">Akun</a><a href="#search" data-i18n="search">Cari</a><a href="#cart"><span data-i18n="bag">Tas</span> (<span id="cartCount">0</span>)</a></div>
+  <div class="tools"><a class="account" href="#about" data-i18n="account">Akun</a><a href="#search" data-i18n="search">Cari</a><a href="#cart"><span data-i18n="bag">Keranjang</span> (<span id="cartCount">0</span>)</a></div>
 </header>
 
 <section class="hero">
