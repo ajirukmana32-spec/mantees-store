@@ -16,9 +16,10 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
 .logo{font-weight:950;font-size:32px;letter-spacing:-2px;text-align:center}.logo span{font-weight:300}
 .tools{display:flex;justify-content:flex-end;gap:19px;font-size:11px}.tools button{border:0;background:none}
 .mobile-menu{display:none}
-.hero{margin:18px 3.5% 0;position:relative;height:min(610px,62vw);min-height:380px;overflow:hidden;background:#e7e7e7}
-.hero img{width:100%;height:100%;object-fit:cover;object-position:center 32%;display:block}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.5),transparent 68%)}
+.hero{margin:18px 3.5% 0;position:relative;aspect-ratio:2048/726;height:auto;min-height:0;overflow:hidden;background:#e7e7e7}
+.hero>a{display:block;width:100%;height:100%}
+.hero img{width:100%;height:100%;object-fit:contain;display:block}
+.hero:after{display:none}
 .hero-copy{position:absolute;z-index:1;left:6%;bottom:12%;color:#fff;max-width:430px}
 .eyebrow{font-size:10px;letter-spacing:2px;font-weight:700;text-transform:uppercase}
 .hero h1{font-size:clamp(38px,6vw,76px);line-height:.94;letter-spacing:-3px;text-transform:uppercase;margin:15px 0}
@@ -55,9 +56,10 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
 .footer h4{font-size:10px;letter-spacing:1px;text-transform:uppercase;margin:7px 0 17px}
 .footer a{display:block;color:#bbb;font-size:11px;margin:11px 0}
 .footer-bottom{border-top:1px solid #333;padding-top:18px;display:flex;justify-content:space-between;color:#888;font-size:9px}
-.cart{position:fixed;right:20px;bottom:20px;background:#111;color:white;padding:14px 18px;border:0;z-index:30;font-size:11px;box-shadow:0 4px 18px #0002}
-@media(max-width:800px){.menu{gap:12px;font-size:9px}.header{padding:0 3%;}.category-grid,.products{grid-template-columns:repeat(2,1fr)}.category{height:260px}.footer-top{grid-template-columns:1fr 1fr}.feature{grid-template-columns:1fr}.feature img{max-height:360px}.hero{height:560px;margin:10px 3% 0}.hero img{object-position:56% center}}
-@media(max-width:560px){.utility{padding:0 15px}.header{height:62px;grid-template-columns:40px 1fr 75px;padding:0 15px}.mobile-menu{display:block;border:0;background:none;font-size:20px}.menu{display:none;position:absolute;top:62px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.menu.open{display:flex}.logo{font-size:27px}.tools{gap:12px;font-size:10px}.tools .account{display:none}.hero{height:510px;min-height:0}.hero img{object-position:56% center}.hero-copy{left:7%;bottom:8%}.hero h1{font-size:48px}.section{padding:42px 15px 10px}.section h2{font-size:22px}.section-head p{display:none}.category-grid{gap:8px}.category{height:220px}.category span{left:9px;bottom:9px;padding:9px 10px;font-size:9px}.tabs{gap:15px;overflow:auto;white-space:nowrap}.products{gap:17px 9px}.product-image{height:250px}.product-info h3{font-size:12px}.price-row{font-size:10px}.price-row button{padding:8px}.feature{margin:42px 15px 10px}.feature-copy{padding:28px 22px}.info-strip{margin:38px 15px;grid-template-columns:1fr}.info{border-right:0;border-bottom:1px solid var(--line)}.footer{padding:38px 18px 20px}.footer-top{gap:25px 16px}.footer-logo{font-size:30px}.footer-bottom{gap:12px;flex-direction:column}.cart{right:12px;bottom:12px}}
+.cart{position:fixed;right:20px;bottom:20px;background:#087f43;color:white;padding:14px 18px;border:0;z-index:30;font-size:11px;font-weight:700;letter-spacing:.3px;box-shadow:0 4px 18px #0002;border-radius:999px}
+.cart:hover{background:#066b39}
+@media(max-width:800px){.menu{gap:12px;font-size:9px}.header{padding:0 3%;}.category-grid,.products{grid-template-columns:repeat(2,1fr)}.category{height:260px}.footer-top{grid-template-columns:1fr 1fr}.feature{grid-template-columns:1fr}.feature img{max-height:360px}.hero{height:auto;min-height:0;margin:10px 3% 0}.hero img{height:auto}}
+@media(max-width:560px){.utility{padding:0 15px}.header{height:62px;grid-template-columns:40px 1fr 75px;padding:0 15px}.mobile-menu{display:block;border:0;background:none;font-size:20px}.menu{display:none;position:absolute;top:62px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.menu.open{display:flex}.logo{font-size:27px}.tools{gap:12px;font-size:10px}.tools .account{display:none}.hero{height:auto;min-height:0}.hero img{height:auto}.hero-copy{left:7%;bottom:8%}.hero h1{font-size:48px}.section{padding:42px 15px 10px}.section h2{font-size:22px}.section-head p{display:none}.category-grid{gap:8px}.category{height:220px}.category span{left:9px;bottom:9px;padding:9px 10px;font-size:9px}.tabs{gap:15px;overflow:auto;white-space:nowrap}.products{gap:17px 9px}.product-image{height:250px}.product-info h3{font-size:12px}.price-row{font-size:10px}.price-row button{padding:8px}.feature{margin:42px 15px 10px}.feature-copy{padding:28px 22px}.info-strip{margin:38px 15px;grid-template-columns:1fr}.info{border-right:0;border-bottom:1px solid var(--line)}.footer{padding:38px 18px 20px}.footer-top{gap:25px 16px}.footer-logo{font-size:30px}.footer-bottom{gap:12px;flex-direction:column}.cart{right:12px;bottom:12px}}
 </style>
 </head>
 <body>
@@ -69,12 +71,13 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
     <a href="#koleksi">Shop All</a><a href="#football">Football</a><a href="#basketball">Basketball</a><a href="#women">Women</a><a href="#teamwear">Teamwear</a>
   </nav>
   <a class="logo" href="#">MANTEES<span>®</span></a>
-  <div class="tools"><a class="account" href="#about">Account</a><a href="#search">Search</a><a href="#cart">Bag (<span id="cartCount">0</span>)</a></div>
+  <div class="tools"><a href="https://wa.me/6285290030046" target="_blank" rel="noopener">WhatsApp ↗</a></div>
 </header>
 
-<section class="hero">
-  <img src="assets/mantees-geo-pulse.webp" alt="MANTEES performance jersey campaign">
-  <div class="hero-copy"><div class="eyebrow">MANTEES / NEW SEASON</div><h1>Move<br>your way.</h1><p>Sportswear built for the game, the team, and everything beyond the field.</p><a class="btn" href="#koleksi">Shop the collection&nbsp; →</a></div>
+<section class="hero" aria-label="MANTEES Move Your Way campaign">
+  <a href="#koleksi" aria-label="Lihat koleksi MANTEES">
+    <img src="assets/mantees-hero-banner.webp" alt="MANTEES Move Your Way — koleksi jersey terbaru">
+  </a>
 </section>
 
 <section class="section">
@@ -82,7 +85,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
   <div class="category-grid">
     <a class="category" href="#football"><img src="assets/mantees-black-tiger.webp" alt="Football collection"><span>FOOTBALL →</span></a>
     <a class="category" href="#basketball"><img src="assets/mantees-chapter-basketball.webp" alt="Basketball collection"><span>BASKETBALL →</span></a>
-    <a class="category" href="#women"><img src="assets/mantees-white-line.webp" alt="Women collection"><span>WOMEN →</span></a>
+    <a class="category" href="#women" id="women"><img src="assets/mantees-white-line.webp" alt="Women collection"><span>WOMEN →</span></a>
     <a class="category" href="#teamwear"><img src="assets/mantees-blue-core.webp" alt="Teamwear collection"><span>TEAMWEAR →</span></a>
   </div>
 </section>
@@ -91,12 +94,12 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
   <div class="section-head"><h2>Featured products</h2><p>Selected MANTEES essentials.</p></div>
   <div class="tabs"><button class="active" onclick="filterProducts('all',this)">All</button><button onclick="filterProducts('football',this)">Football</button><button onclick="filterProducts('basketball',this)">Basketball</button><button onclick="filterProducts('teamwear',this)">Teamwear</button></div>
   <div class="products" id="productGrid">
-    <article class="product" data-category="football"><div class="product-image"><img src="assets/mantees-geo-pulse.webp" alt="Geo Pulse jersey"><span class="tag">New</span></div><div class="product-info"><div class="type">Football / Jersey</div><h3>Geo Pulse Jersey</h3><p>Performance collection</p><div class="price-row"><span>Contact for price</span><button onclick="order('Geo Pulse Jersey')">Shop now</button></div></div></article>
+    <article class="product" id="football" data-category="football"><div class="product-image"><img src="assets/mantees-geo-pulse.webp" alt="Geo Pulse jersey"><span class="tag">New</span></div><div class="product-info"><div class="type">Football / Jersey</div><h3>Geo Pulse Jersey</h3><p>Performance collection</p><div class="price-row"><span>Contact for price</span><button onclick="order('Geo Pulse Jersey')">Shop now</button></div></div></article>
     <article class="product" data-category="football"><div class="product-image"><img src="assets/mantees-blue-core.webp" alt="Blue Core jersey"><span class="tag">Featured</span></div><div class="product-info"><div class="type">Football / Jersey</div><h3>Blue Core Jersey</h3><p>Match-inspired collection</p><div class="price-row"><span>Contact for price</span><button onclick="order('Blue Core Jersey')">Shop now</button></div></div></article>
     <article class="product" data-category="football"><div class="product-image"><img src="assets/mantees-white-line.webp" alt="White Line jersey"></div><div class="product-info"><div class="type">Football / Jersey</div><h3>White Line Jersey</h3><p>Minimal team collection</p><div class="price-row"><span>Contact for price</span><button onclick="order('White Line Jersey')">Shop now</button></div></div></article>
     <article class="product" data-category="football"><div class="product-image"><img src="assets/mantees-green-away.webp" alt="Green Away jersey"></div><div class="product-info"><div class="type">Football / Jersey</div><h3>Green Away Jersey</h3><p>Team edition</p><div class="price-row"><span>Contact for price</span><button onclick="order('Green Away Jersey')">Shop now</button></div></div></article>
     <article class="product" data-category="football"><div class="product-image"><img src="assets/mantees-black-tiger.webp" alt="Black Tiger jersey"><span class="tag">Special edition</span></div><div class="product-info"><div class="type">Football / Fantasy</div><h3>Black Tiger Jersey</h3><p>Fantasy series</p><div class="price-row"><span>Contact for price</span><button onclick="order('Black Tiger Jersey')">Shop now</button></div></div></article>
-    <article class="product" data-category="basketball"><div class="product-image"><img src="assets/mantees-chapter-basketball.webp" alt="Chapter basketball apparel"></div><div class="product-info"><div class="type">Basketball / Apparel</div><h3>Chapter Basketball</h3><p>Sportstyle collection</p><div class="price-row"><span>Contact for price</span><button onclick="order('Chapter Basketball')">Shop now</button></div></div></article>
+    <article class="product" id="basketball" data-category="basketball"><div class="product-image"><img src="assets/mantees-chapter-basketball.webp" alt="Chapter basketball apparel"></div><div class="product-info"><div class="type">Basketball / Apparel</div><h3>Chapter Basketball</h3><p>Sportstyle collection</p><div class="price-row"><span>Contact for price</span><button onclick="order('Chapter Basketball')">Shop now</button></div></div></article>
   </div>
 </section>
 
@@ -113,7 +116,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
   <div><h4>Help</h4><a href="#about">Contact us</a><a href="#about">Shipping information</a><a href="#about">Returns</a><a href="#about">FAQ</a></div>
   <div><h4>Follow MANTEES</h4><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Shopee</a><a href="#">WhatsApp</a></div>
 </div><div class="footer-bottom"><span>© 2026 MANTEES. All rights reserved.</span><span>Privacy · Terms · Indonesia</span></div></footer>
-<button class="cart" onclick="alert('Hubungi MANTEES untuk pemesanan produk.')" id="cart">Bag / Enquire</button>
+<a class="cart" href="https://wa.me/6285290030046?text=Halo%20MANTEES%2C%20saya%20ingin%20bertanya%20tentang%20produk." target="_blank" rel="noopener" id="cart">Chat WhatsApp&nbsp; ↗</a>
 <script>
 function filterProducts(cat,btn){document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.product').forEach(p=>p.style.display=(cat==='all'||p.dataset.category===cat)?'block':'none')}
 function order(name){const phone='6285290030046';const msg='Halo MANTEES, saya tertarik dengan '+name+'. Mohon info harga dan ukuran.';window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(msg),'_blank')}
